@@ -1,19 +1,21 @@
-# Please Note: This project is archived and no longer maintained by Localhost:314 Software.
-
-<img width="256" height="89" alt="Image of HTML Ledger Logo" src="https://github.com/user-attachments/assets/eb79399e-4ea5-4207-b8af-da2663d92334" />
-
-# HTMLedger
-
-**Free HTML editing for Windows. Two editions. Zero compromise.**
-
-HTMLedger is a desktop HTML editor built for people who work with HTML files every day: writers, developers, email designers, and small business owners alike. It comes in two editions so you can pick exactly what you need, nothing more.
-
-[**Download HTMLedger →**](https://htmledger.localhost314.com/main/download) &nbsp;·&nbsp; [**Download Lite →**](https://htmledger.localhost314.com/lite/download) &nbsp;·&nbsp; [**Website →**](https://htmledger.localhost314.com)
-
+# HTMLedger (Archived)
+ 
+<img width="256" height="89" alt="HTMLedger logo" src="https://github.com/user-attachments/assets/eb79399e-4ea5-4207-b8af-da2663d92334" />
+ 
+> **This project is archived.** HTMLedger is no longer developed, supported, or distributed by Localhost:314 Software. This repository is kept read-only for reference. Downloads are no longer available.
+ 
 ---
-
-## Two editions. One great experience.
-
+ 
+## About
+ 
+HTMLedger was a free desktop HTML editor for Windows. It was made for people who worked with HTML files every day, including writers, developers, email designers and small business owners.
+ 
+It came in two editions: a full-featured edition built on Monaco and a lightweight edition built on CodeMirror 6. Both editions were free, worked fully offline, collected no telemetry and required no account.
+ 
+---
+ 
+## Editions at a glance
+ 
 |  | HTMLedger | HTMLedger Lite |
 |---|---|---|
 | **Editor engine** | Monaco (VS Code's core) | CodeMirror 6 |
@@ -27,78 +29,53 @@ HTMLedger is a desktop HTML editor built for people who work with HTML files eve
 | **Workspace backup** | ✓ | — |
 | **Portable build** | — | ✓ |
 | **Installed size** | ~687 MB | ~260 MB |
-
-Both editions are **100% free**, work **fully offline**, and collect **zero telemetry**. No account. No subscription. No catch.
+ 
 ---
-
+ 
 ## HTMLedger
-
-The full-featured edition powered by Monaco — the same editor engine that drives Visual Studio Code.
-
-- **Monaco Editor** with Emmet, minimap, format-on-save, and full IntelliSense-style editing
-- **Multi-tab workflow** with unsaved-change indicators on every tab
-- **DMARC aggregate report viewer** — open any DMARC XML and instantly see a visual breakdown, no uploads required
-- **Snippet library** — 16 built-in code blocks across HTML, CSS, and JS, plus custom snippets that persist across sessions
-- **Find in folder** — grep-style search across your entire workspace with file, line number, and code preview
-- **Workspace manager** — card grid view with search, sort, and rename. Back up and restore any workspace on a schedule you set
-- **File watcher** — get notified when a file changes on disk while you're editing
-- **Settings panel** — font family, font size, tab size, autosave, minimap, and more
-  
-<a href="https://apps.microsoft.com/detail/9P2G56KQTJDB?referrer=appbadge&mode=full" target="_blank"  rel="noopener noreferrer">
-	<img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200"/>
-</a>
-
-[Download HTMLedger Directly From Us →](https://htmledger.localhost314.com/main/download/direct) · [View all features](https://htmledger.localhost314.com/main)
-
+ 
+The full edition was built on Monaco, the editor engine behind Visual Studio Code. Its features included:
+ 
+- **Monaco Editor** with Emmet, a minimap, format-on-save and IntelliSense-style editing
+- **Multi-tab workflow** with unsaved-change indicators on each tab
+- **DMARC aggregate report viewer** that parsed DMARC XML locally and showed a visual breakdown
+- **Snippet library** with 16 built-in HTML, CSS and JS blocks, plus custom snippets saved between sessions
+- **Find in folder** for searching an entire workspace, with file names, line numbers and code previews
+- **Workspace manager** with a card grid, search, sorting, renaming and scheduled backup and restore
+- **File watcher** that gave notice when an open file changed on disk
+- **Settings panel** for font family, font size, tab size, autosave, minimap and more
+ 
 ---
-
+ 
 ## HTMLedger Lite
-
-The ultralight edition built on CodeMirror 6. Fast to open, small to ship, and focused on the essentials.
-
-- **CodeMirror 6** with syntax highlighting for HTML, CSS, JS, JSX, TS, TSX, JSON, XML, SVG, Markdown, and plain text
+ 
+The Lite edition was built on CodeMirror 6. It opened quickly, had a smaller footprint and focused on the essentials. Its features included:
+ 
+- **CodeMirror 6** with syntax highlighting for HTML, CSS, JS, JSX, TS, TSX, JSON, XML, SVG, Markdown and plain text
 - **Multi-tab editing** with unsaved-change indicators
-- **Workspace manager** — the same card-grid experience as the full edition
-- **File search** within your workspace
+- **Workspace manager** with the same card grid as the full edition
+- **File search** by file name within a workspace (it did not search inside file contents)
 - **Live HTML preview** panel
-- **Portable build** — runs directly from a folder, no installer or admin rights needed
-- **Settings panel** — font size, tab size, and theme
-
-<a href="https://apps.microsoft.com/detail/9NFD2K13FB56?referrer=appbadge&mode=full" target="_blank"  rel="noopener noreferrer">
-	<img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200"/>
-</a>
-
-[Download HTMLedger Lite Directly From Us →](https://htmledger.localhost314.com/lite/download/direct) · [Learn more](https://htmledger.localhost314.com/lite)
-
+- **Portable build** that ran from a folder without an installer or admin rights
+- **Settings panel** for font size, tab size and theme
+ 
 ---
-
-## Privacy first
-
-Everything runs on your machine. HTMLedger never uploads your files, never phones home, and never creates an account on your behalf. The DMARC viewer parses XML locally. The workspace backup saves to your own disk. There is no server.
-
+ 
+## Privacy
+ 
+HTMLedger ran entirely on the user's machine. It did not upload files, send data to any server or create accounts. The DMARC viewer parsed XML locally, and workspace backups were saved to the user's own disk.
+ 
 ---
-
-## Open source
-
-HTMLedger is fully open source — including this repository and the website at [htmledger.localhost314.com](https://htmledger.localhost314.com). You're welcome to read the code, open issues, or suggest improvements.
-
---
-
-## About
-
-<img width="223" height="36" alt="Local Host 314 Logo" src="https://github.com/user-attachments/assets/2b200ea6-35d3-46f4-879d-6edb67938cf2" />
-
-HTMLedger is developed and maintained by **[Localhost:314](https://localhost314.com)**, a web development company based in St. Louis, Missouri. Localhost:314 creates a range of products: from planning trips and editing HTML files to helping small businesses fulfill orders with advanced online systems.
-
-- 🌐 [htmledger.localhost314.com](https://htmledger.localhost314.com)
-- 🏢 [localhost314.com](https://localhost314.com)
-- 💬 [Contact us](https://htmledger.localhost314.com/contact)
-- 🐛 [Report an issue](https://github.com/localhost-314/HTMLedger/issues)
-
+ 
+## Source code
+ 
+HTMLedger was released as open source. The code in this repository is preserved for reference and remains available to read and fork. Because this repository is archived, issues and pull requests are no longer accepted.
+ 
+The project website, [htmledger.localhost314.com](https://htmledger.localhost314.com), may no longer be online.
+ 
 ---
-
-*Free for personal and commercial use · MIT License · Windows 10 & 11 (64-bit)*
-
----
-
-*Also see other projects by Localhost:314 — [**Globe Itinerary**](https://globeitinerary.com/) — Free and powerful trip itinerary building with AI tools, jet-lag planning, and collaboration. · [**Order Dispatchy**](https://orderdispatchy.com) — Online ordering systems with Kanban-style overview and driver live GPS tracking for small businesses, all without replacing your current driver fleet.*
+ 
+*Thank you to everyone who used HTMLedger.*
+ 
+**Localhost:314 Software**
+ 
