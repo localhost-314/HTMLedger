@@ -1,42 +1,26 @@
-import { useEffect, useRef, useState } from 'react';
+import { useRef, useState } from 'react';
 
 interface Banner { message: string; type: 'info' | 'warning' | 'success'; linkUrl?: string; linkText?: string; }
 
-const DISMISS_KEY = 'banner-dismissed';
+const DISMISS_KEY = 'banner-dismissed-archived';
 const CSS_VAR = '--banner-h';
 
+const ARCHIVED_BANNER: Banner = {
+  message: 'This project is no longer actively maintained.',
+  type: 'warning',
+  linkUrl: 'https://github.com/localhost-314/HTMLedger',
+  linkText: 'View on GitHub',
+};
+
 export default function SiteBanner() {
-  const [banner, setBanner] = useState<Banner | null>(null);
-  const [visible, setVisible] = useState(false);
+  const [visible, setVisible] = useState(() => sessionStorage.getItem(DISMISS_KEY) !== '1');
+  const banner = ARCHIVED_BANNER;
   const ref = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
-    fetch('/api/banner')
-      .then(r => r.json())
-      .then((data: Banner | null) => {
-        if (!data?.message) return;
-        if (sessionStorage.getItem(DISMISS_KEY) === data.message) return;
-        setBanner(data);
-        setVisible(true);
-      })
-      .catch(() => {});
-  }, []);
-
-  useEffect(() => {
-    if (!visible || !ref.current) {
-      document.documentElement.style.removeProperty(CSS_VAR);
-      return;
-    }
-    const ro = new ResizeObserver(() => {
-      document.documentElement.style.setProperty(CSS_VAR, `${ref.current!.offsetHeight}px`);
-    });
-    ro.observe(ref.current);
-    return () => { ro.disconnect(); document.documentElement.style.removeProperty(CSS_VAR); };
-  }, [visible]);
-
   function dismiss() {
-    if (banner) sessionStorage.setItem(DISMISS_KEY, banner.message);
+    sessionStorage.setItem(DISMISS_KEY, '1');
     setVisible(false);
+    document.documentElement.style.removeProperty(CSS_VAR);
   }
 
   if (!visible || !banner) return null;
