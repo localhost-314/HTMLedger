@@ -1,3 +1,5 @@
+# Please Note: This project is archived and no longer maintained by Localhost:314 Software.
+
 <img width="256" height="89" alt="Image of HTML Ledger Logo" src="https://github.com/user-attachments/assets/eb79399e-4ea5-4207-b8af-da2663d92334" />
 
 # HTMLedger
